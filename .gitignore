@@ -1,0 +1,10 @@
+# Capture files - never commit evidence/pcaps to a public repo
+*.pcap
+*.pcapng
+*.cap
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
